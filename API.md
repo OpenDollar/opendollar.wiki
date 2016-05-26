@@ -15,5 +15,5 @@ openDollar.balanceOf('0xe176d196224fbf33d779f4a6275dcc31f3071f23', function(err,
 
 Here is an example JavaScript code that will send 12.38 OD to `ODLOPDLCLIENT000` ICAP:
 ```js
-openDollar.transferToICAP(web3.eth.iban.fromBban('ODLOPDLCLIENT000').toString(), 123800, {from: eth.account[0], gasPrice: '20000000000', gas: '70000'}, function(err, tx) { console.log(err, tx); });
+openDollar.transferToICAP(eth.iban.fromBban('ODLOPDLCLIENT000').toString(), 123800, {from: eth.account[0], gasPrice: '20000000000', gas: '70000'}, function(err, tx) { console.log(err, tx); });
 ```
